@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Adrija 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 3em;
+    }
+
+    h2 {
+      font-weight: normal;
+      opacity: 0.9;
+    }
+
+    p {
+      font-size: 1.3em;
+      max-width: 700px;
+      margin: 20px auto;
+    }
+
+    .heart {
+      font-size: 50px;
+      animation: beat 1s infinite;
+    }
+
+    img {
+      width: 260px;
+      border-radius: 20px;
+      margin: 15px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+      transition: transform 0.4s;
+    }
+
+    img:hover {
+      transform: scale(1.08);
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      background: #fff;
+      color: #ff4d6d;
+      cursor: pointer;
+    }
+
+    .hidden {
+      display: none;
+      font-size: 1.6em;
+      margin-top: 20px;
+    }
+
+    .popup {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      visibility: hidden;
+    }
+
+    .popup-content {
+      background: white;
+      color: #ff4d6d;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    @keyframes beat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>For My Beautiful Adrija 💕</h1>
+  <h2>— From Vicky ❤️</h2>
+
+  <div class="heart">❤️</div>
+
+  <p>
+    Adrija, you are the most beautiful part of my life.
+    Every moment with you feels like a dream I never want to wake up from.
+  </p>
+
+  <p>
+    Your smile, your eyes, everything about you makes my world brighter.
+    I am so lucky to have you 💖
+  </p>
+
+  <!-- YOUR PHOTOS -->
+  <div>
+    <img src="1.jpg">
+    <img src="2.jpg">
+    <img src="3.jpg">
+  </div>
+
+  <p>Every picture of you is my favorite 💕</p>
+
+  <button onclick="showMessage()">Click Here 💌</button>
+
+  <div id="message" class="hidden">
+    I LOVE YOU FOREVER, ADRIJA 💞 – Yours, Vicky
+  </div>
+</div>
+
+<!-- Surprise Popup -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h2>Adrija 💖</h2>
+    <p>Will you stay with me forever? 💍</p>
+    <button onclick="answerYes()">Yes 💕</button>
+    <button onclick="answerNo()">No 😢</button>
+    <p id="response"></p>
+  </div>
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("message").style.display = "block";
+
+  setTimeout(() => {
+    document.getElementById("popup").style.visibility = "visible";
+  }, 1500);
+}
+
+function answerYes() {
+  document.getElementById("response").innerHTML =
+    "You just made me the happiest person alive ❤️";
+}
+
+function answerNo() {
+  document.getElementById("response").innerHTML =
+    "No is not allowed 😝 Try again 💖";
+}
+</script>
+
+</body>
+</html>
